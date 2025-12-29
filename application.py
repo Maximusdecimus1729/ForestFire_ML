@@ -32,9 +32,6 @@ def predict_datapoint():
         Classes = float(request.form.get('Classes'))
         Region = float(request.form.get('Region'))
         
-        
-        
-        
         # Create input array for prediction
         input_data = np.array([[Temperature, RH, Ws, Rain, FFMC, DMC, ISI, Classes, Region]])
         
@@ -49,6 +46,9 @@ def predict_datapoint():
     else:
         # Get form data
         return render_template('home.html')
+        
+        
+        
 
 
 if __name__ == '__main__':
